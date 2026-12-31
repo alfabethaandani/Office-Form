@@ -1,0 +1,6 @@
+{
+  "name": "Office Form Yayasan",
+  "description": "Portal internal HR Yayasan Kasih Yang Utama untuk peraturan yayasan, review form cabang, dan formulir kantor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yayasan Kasih Yang Utama</title>
+    <meta
+      name="description"
+      content="Portal internal HR Yayasan Kasih Yang Utama untuk peraturan yayasan, review form cabang, dan formulir kantor."
+    />
+    <meta property="og:title" content="Yayasan Kasih Yang Utama" />
+    <meta
+      property="og:description"
+      content="Portal internal HR Yayasan Kasih Yang Utama untuk peraturan yayasan, review form cabang, dan formulir kantor."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Questrial&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#peraturan" class="brand-link" aria-label="Beranda Yayasan Kasih Yang Utama">
+          <img
+            id="brand-logo-img"
+            class="brand-logo-img"
+            src="./logo.png"
+            alt="Yayasan Kasih Yang Utama"
+            height="44"
+            referrerpolicy="no-referrer"
+          />
+          <span id="brand-logo-fallback" class="brand-logo-fallback" hidden>
+            Yayasan Kasih Yang Utama
+          </span>
+        </a>
+
+        <nav class="main-nav" role="tablist" aria-label="Menu utama portal">
+          <button
+            type="button"
+            id="tab-peraturan"
+            class="nav-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="tab-panel"
+            data-tab="peraturan"
+          >
+            Peraturan Yayasan
+          </button>
+          <button
+            type="button"
+            id="tab-review"
+            class="nav-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-panel"
+            data-tab="review"
+          >
+            Review Form
+          </button>
+          <button
+            type="button"
+            id="tab-office-form"
+            class="nav-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-panel"
+            data-tab="office-form"
+          >
+            Office Form
+          </button>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="open-guide-btn" class="guide-btn">
+            Panduan
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="konten-utama" class="site-main">
+      <div class="page-intro">
+        <div class="intro-copy">
+          <p id="foundation-kicker" class="foundation-kicker">Office Form Yayasan</p>
+          <h1 id="page-heading" class="page-heading">Peraturan Yayasan</h1>
+          <p id="page-description" class="page-description">
+            Kumpulan peraturan, kebijakan, dan pedoman kerja resmi Yayasan Kasih Yang Utama.
+          </p>
+        </div>
+        <p id="page-meta" class="page-meta tabular"></p>
+      </div>
+
+      <section
+        id="tab-panel"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-peraturan"
+      ></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p id="footer-copy">© Yayasan Kasih Yang Utama · Office Form Yayasan</p>
+        <p id="footer-note">Untuk penggunaan internal tim HR dan karyawan.</p>
+      </div>
+    </footer>
+
+    <dialog id="guide-dialog" class="guide-dialog" aria-labelledby="guide-title">
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <h2 id="guide-title" class="dialog-title">Panduan Penggunaan</h2>
+        </div>
+        <ul class="dialog-list">
+          <li>
+            <strong>Peraturan Yayasan:</strong> Klik <strong>Lihat</strong> atau
+            <strong>Download</strong> untuk membuka folder Google Drive peraturan resmi.
+          </li>
+          <li>
+            <strong>Review Form:</strong> Pilih <strong>Employee Feedback</strong> atau
+            <strong>Peer Review</strong>, lalu pilih cabang Anda. Formulir akan terbuka di tab baru.
+          </li>
+          <li>
+            <strong>Office Form:</strong> Klik <strong>Lihat</strong> untuk membaca dokumen atau
+            <strong>Download Word</strong> untuk mengunduh versi <code>.docx</code>. Untuk tautan
+            Google Docs, tautan unduhan Word dibuat otomatis.
+          </li>
+          <li>
+            <strong>Belum tersedia:</strong> Menunjukkan tautan formulir atau dokumen belum
+            ditambahkan oleh tim HR.
+          </li>
+          <li>
+            <strong>Untuk pengelola HR:</strong> Seluruh tautan dapat diubah dan ditambah melalui
+            file <code>config.js</code>, dan logo dapat diganti dengan menimpa file
+            <code>logo.png</code>.
+          </li>
+        </ul>
+        <div class="dialog-footer">
+          <button type="button" id="close-guide-btn" class="btn btn-primary">Tutup</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- File konfigurasi tautan & logika portal (JavaScript murni) -->
+    <script src="./config.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
