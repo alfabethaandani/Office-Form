@@ -144,7 +144,7 @@ window.PORTAL_CONFIG = {
         description:
           "Formulir permohonan cuti tahunan, cuti sakit, atau izin khusus karyawan.",
         // Saat tautan diganti ke link Google Docs langsung, unduhan .docx dibuat otomatis
-        url: "https://drive.google.com/drive/search?q=updated%20leave",
+        url: "https://drive.google.com/file/d/1yuOXlXg3uaSmC6HKNVsiQ9lLKez5_wx0/view?usp=drive_link",
         downloadUrl: "",
       },
       {
